@@ -1,0 +1,146 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "MagenX404",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Getting started",
+            "pages": ["index", "quickstart", "installation", "nextjs-setup"]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/blacklist",
+              "features/timelock",
+              "features/multitoken",
+              "features/activity",
+              "features/tier",
+              "features/nodebt",
+              "features/age"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "utilities/wallet-detection",
+              "utilities/geolocation",
+              "utilities/wallet-modal"
+            ]
+          },
+          {
+            "group": "Server",
+            "pages": ["server/setup", "server/deployment"]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/react",
+              "examples/typescript",
+              "examples/error-handling"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api-reference/introduction",
+              "api-reference/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api-reference/endpoints/blacklist",
+              "api-reference/endpoints/timelock",
+              "api-reference/endpoints/multitoken",
+              "api-reference/endpoints/activity",
+              "api-reference/endpoints/tier",
+              "api-reference/endpoints/nodebt",
+              "api-reference/endpoints/age"
+            ]
+          },
+          {
+            "group": "Types",
+            "pages": [
+              "api-reference/types/configs",
+              "api-reference/types/results"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "GitHub",
+          "href": "https://github.com/Magenx404",
+          "icon": "github"
+        },
+        {
+          "anchor": "NPM",
+          "href": "https://www.npmjs.com/package/magenx404",
+          "icon": "npm"
+        },
+        {
+          "anchor": "Twitter",
+          "href": "https://twitter.com/magenx404",
+          "icon": "twitter"
+        },
+        {
+          "anchor": "Website",
+          "href": "https://magenx404.com",
+          "icon": "globe"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@magenx404.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Get Started",
+      "href": "https://magenx404.mintlify.app/quickstart"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/Magenx404",
+      "twitter": "https://twitter.com/magenx404"
+    }
+  }
+}
